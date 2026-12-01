@@ -1,279 +1,78 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Produtividade noite 28/11/2026</title>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Produtividade noite 01/12/2026</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%23FFE600%22/%3E%3Cpath%20d%3D%22M32%2012%20L50%2021%20L50%2043%20L32%2052%20L14%2043%20L14%2021%20Z%22%20fill%3D%22%233483FA%22/%3E%3Cpath%20d%3D%22M14%2021%20L32%2030%20L50%2021%22%20fill%3D%22none%22%20stroke%3D%22%23FFE600%22%20stroke-width%3D%223%22%20stroke-linejoin%3D%22round%22/%3E%3Cpath%20d%3D%22M32%2030%20L32%2052%22%20stroke%3D%22%23FFE600%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M23%2016.5%20L41%2025.5%22%20stroke%3D%22%23FFFFFF%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.6%22/%3E%3C/svg%3E">
 <style>
-:root{--bg:#f5f5f5;--card:#ffffff;--ink:#1a1a1a;--muted:#6b6b6b;--line:#e3e3e3;--yellow:#FFE600;--blue:#3483FA;--green:#00A650;--red:#E53935;--gold:#FFD700;--silver:#C0C0C0;--bronze:#CD7F32}
-body.dark{--bg:#121212;--card:#1e1e1e;--ink:#f2f2f2;--muted:#a8a8a8;--line:#333}
+:root{--bg:#ffffff;--fg:#1f2328;--card:#f7f7f8;--line:#e3e4e8;--sub:#5b616e;--g:#c8f2d6;--y:#fff1a8;--r:#ffd3d3;--gn:#0a7d3c;--gc:#9aa0aa}
+body.dark{--bg:#121417;--fg:#eceef2;--card:#1d2026;--line:#2e333c;--sub:#a3a9b5;--g:#1f6b40;--y:#7a6a12;--r:#7a2323;--gn:#7be2a5;--gc:#7d8491}
 *{box-sizing:border-box}
-body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--ink);font-size:15px}
-header{background:var(--yellow);color:#111;padding:22px 20px;display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
-header h1{margin:0 0 6px;font-size:26px}
-header .sub{font-size:14px;line-height:1.5}
-header .btn{background:#111;color:#FFE600;border:0;border-radius:8px;padding:9px 14px;font-weight:700;cursor:pointer;white-space:nowrap}
-main{max-width:1000px;margin:0 auto;padding:18px 14px 40px}
-section{margin-bottom:28px}
-h2{font-size:20px;margin:0 0 6px}
-h3{font-size:17px;margin:0 0 10px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:16px}
-.legend{font-size:13px;color:var(--muted);margin:0 0 12px;display:flex;gap:14px;flex-wrap:wrap}
-.legend span.dot{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:5px;vertical-align:-1px}
-.note{font-size:13px;color:var(--muted);font-style:italic;margin-top:8px}
-/* podium */
-.podium{display:flex;justify-content:center;align-items:flex-end;gap:10px;flex-wrap:nowrap;padding-top:6px}
-.pod{width:31%;max-width:200px;text-align:center}
-.pod svg{width:62px;height:62px;display:block;margin:0 auto}
-.pod .pname{font-weight:700;font-size:14px;margin-top:4px;min-height:36px}
-.pod .pstat{font-size:12px;color:var(--muted);margin-bottom:6px}
-.step{border-radius:8px 8px 0 0;color:#111;font-weight:800;font-size:18px;display:flex;align-items:center;justify-content:center}
-.pos1 .step{height:96px;background:var(--gold)}
-.pos2 .step{height:70px;background:var(--silver)}
-.pos3 .step{height:52px;background:var(--bronze)}
-.pos1 svg .body{fill:var(--gold)}
-.pos2 svg .body{fill:var(--silver)}
-.pos3 svg .body{fill:var(--bronze)}
-/* charts */
-.chart{display:flex;gap:6px;overflow-x:auto;padding-bottom:6px}
-.hc{flex:0 0 96px;text-align:center;font-size:12px}
-.hc .hl{font-weight:700;margin-bottom:4px}
-.hc .bar-wrap{height:110px;display:flex;align-items:flex-end;justify-content:center;border-bottom:1px solid var(--line)}
-.hc .bar{width:60%;background:var(--blue);border-radius:4px 4px 0 0;min-height:0}
-.hc .cnt{font-weight:700;margin-top:4px}
-.hc .none{color:var(--muted);font-size:11px;padding-top:40px}
-.hc .met{color:var(--green);font-weight:600;margin-top:6px;line-height:1.4}
-.hc .nomet{color:#8a8a8a;margin-top:4px;line-height:1.4}
-/* tables */
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--fg)}
+header{background:#FFE600;color:#1f2328;padding:18px 20px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+header .txt{flex:1;min-width:240px}
+header h1{margin:0 0 6px;font-size:24px}
+header .info{font-size:14px;line-height:1.5}
+header .btn{background:#1f2328;color:#FFE600;border:0;border-radius:8px;padding:9px 14px;font-weight:bold;cursor:pointer}
+.illus{width:150px;height:auto}
+.wrap{max-width:1100px;margin:0 auto;padding:16px}
+.dna{display:block;width:100%;max-width:900px;margin:0 auto}
+h2{font-size:20px;margin:6px 0 12px}
+.meta{font-size:13px;color:var(--sub);font-weight:normal}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin:14px 0}
+.podium{display:flex;justify-content:center;align-items:flex-end;gap:10px;flex-wrap:wrap}
+.pcol{display:flex;flex-direction:column;align-items:center;width:150px}
+.pname{font-weight:bold;font-size:14px;text-align:center;margin-top:4px}
+.pval{font-size:12px;color:var(--sub);text-align:center}
+.step{width:100%;margin-top:6px;border-radius:8px 8px 0 0;background:#3483FA;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:bold;font-size:20px}
+.pcol:nth-child(2) .step{background:#3483FA}
+.note{font-size:13px;color:var(--sub);text-align:center}
+.sec{margin-top:24px}
+.legend{font-size:13px;color:var(--sub);margin:4px 0 10px}
+.sw{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:middle;margin:0 4px 0 10px}
+.chartbox{margin:12px 0}
+.chartbox h3{font-size:15px;margin:8px 0}
+.chart{display:grid;grid-template-columns:repeat(8,minmax(90px,1fr));gap:6px;overflow-x:auto}
+.ccol{display:flex;flex-direction:column;align-items:center;min-width:90px}
+.cnum{font-size:12px;color:var(--sub)}
+.cbar-wrap{height:110px;width:100%;display:flex;align-items:flex-end;justify-content:center;border-bottom:1px solid var(--line)}
+.cbar{width:60%;background:#00A650;border-radius:6px 6px 0 0;min-height:2px}
+.chl{font-size:12px;font-weight:bold;margin-top:4px}
+.cnames{margin-top:6px;width:100%;text-align:center}
+.ng,.nc{display:flex;flex-direction:column;gap:2px;margin-bottom:6px}
+.nmg{font-size:12px;color:var(--gn);font-weight:bold}
+.nmc{font-size:12px;color:var(--gc)}
 .tw{overflow-x:auto;-webkit-overflow-scrolling:touch}
-table{width:100%;min-width:720px;border-collapse:collapse;table-layout:fixed;font-size:13px}
-th,td{padding:6px 4px;border-bottom:1px solid var(--line);text-align:center;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-th{background:var(--yellow);color:#111;font-size:12px}
-td.nm{text-align:left;font-weight:600}
-td.rk{font-weight:700}
-td.tot,td.liq{font-weight:700}
-td.g{background:var(--green);color:#fff;font-weight:700}
-td.y{background:var(--yellow);color:#111;font-weight:700}
-td.r{background:var(--red);color:#fff;font-weight:700}
-tr.totrow td{font-weight:800;background:var(--line)}
-@media (max-width:600px){
-  body{font-size:13px}
-  header h1{font-size:20px}
-  h2{font-size:17px}
-  .podium{gap:6px}
-  .pod .pname{font-size:12px}
-  table{font-size:11px;min-width:680px}
+table{width:100%;border-collapse:collapse;font-size:13px;table-layout:fixed;min-width:620px}
+th,td{padding:6px 4px;border-bottom:1px solid var(--line);text-align:center}
+th{font-size:12px;color:var(--sub)}
+td.nm{text-align:left;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+td.num{font-variant-numeric:tabular-nums}
+td.g{background:var(--g)}td.y{background:var(--y)}td.r{background:var(--r)}
+td.nd{color:var(--sub)}
+td.liq,td.tot{font-weight:bold}
+tr.totrow td{font-weight:bold;border-top:2px solid var(--line)}
+footer{font-size:13px;color:var(--sub);padding:16px;text-align:center}
+@media (max-width:640px){
+  header h1{font-size:19px}
+  table{font-size:10.5px;min-width:560px}
   th{font-size:10px}
-  .hc{flex-basis:80px}
+  .chart{grid-template-columns:repeat(8,90px)}
+  .pcol{width:120px}
 }
-footer{font-size:12px;color:var(--muted);margin-top:20px;line-height:1.6}
-</style>
-</head>
-<body>
-<header>
-  <div>
-    <h1>Produtividade noite 28/11/2026</h1>
-    <div class="sub">Turno D0 = 28/11/2026 &nbsp;·&nbsp; Janela: 27/11 23H até 28/11 06:59<br>Manager: Jorrani / Aline</div>
-  </div>
-  <button class="btn" id="themeBtn" type="button">Modo noturno</button>
-</header>
+</style></head><body>
+<header><div class="txt"><h1>Produtividade noite 01/12/2026</h1>
+<div class="info">Turno D0 = 01/12/2026<br>Janela: 30/11 23H até 01/12 06:59<br>Manager: Jorrani / Aline</div></div>
+<button id="tbtn" class="btn" onclick="toggleTheme()">Modo noturno</button></header>
+<div class="wrap">
 
-<main>
-  <section id="podios">
-    <h2>Pódio do turno</h2>
-    <div id="podiums"></div>
-  </section>
-
-  <section id="metas">
-    <h2>Quem bateu a meta, hora a hora</h2>
-    <div class="legend">
-      <span><span class="dot" style="background:var(--green)"></span>Bateram (verde)</span>
-      <span><span class="dot" style="background:#8a8a8a"></span>Não bateram (cinza)</span>
-    </div>
-    <div id="charts"></div>
-  </section>
-
-  <section id="tabelas">
-    <h2>Ranking por processo</h2>
-    <div id="tables"></div>
-  </section>
-
-  <section>
-    <div class="card">
-      <h3>Legenda</h3>
-      <div class="legend">
-        <span><span class="dot" style="background:var(--green)"></span>Verde: unidades ≥ meta da hora</span>
-        <span><span class="dot" style="background:var(--yellow)"></span>Amarelo: ≥ 90% da meta</span>
-        <span><span class="dot" style="background:var(--red)"></span>Vermelho: abaixo de 90% da meta</span>
-        <span>– : hora sem registro</span>
-      </div>
-      <div class="note">Cada célula mostra unidades processadas na hora (não a taxa). 23H e processos sem meta não têm cor. LÍQ = unidades / horas efetivas no turno. TOT = unidades no turno. Janela: 27/11 23H até 28/11 06:59 (faixa 00H a 07H conforme regra de START_HOUR).</div>
-    </div>
-    <footer>Jorrani Salles &amp; Aline Mota</footer>
-  </section>
-</main>
-
+<section class="sec"><h2>Pódio do turno</h2><section class="card"><h2>Packing <span class="meta">Meta 105 un/h</span></h2><div class="podium"><div class="pcol"><div class="pfig"><svg viewBox="0 0 60 80" width="54" height="72" aria-hidden="true"><circle cx="30" cy="13" r="9" fill="#C0C0C0"/><path d="M30 25 L30 50" stroke="#C0C0C0" stroke-width="8" stroke-linecap="round"/><path d="M30 33 L17 22 L11 9" stroke="#C0C0C0" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M30 33 L43 22 L49 9" stroke="#C0C0C0" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M30 50 L22 76 M30 50 L38 76" stroke="#C0C0C0" stroke-width="6" stroke-linecap="round"/></svg></div><div class="pname">Tatiane Silva</div><div class="pval">34 un · LÍQ 117,0</div><div class="step" style="height:80px">2º</div></div><div class="pcol"><div class="pfig"><svg viewBox="0 0 60 80" width="54" height="72" aria-hidden="true"><circle cx="30" cy="13" r="9" fill="#FFD700"/><path d="M30 25 L30 50" stroke="#FFD700" stroke-width="8" stroke-linecap="round"/><path d="M30 33 L17 22 L11 9" stroke="#FFD700" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M30 33 L43 22 L49 9" stroke="#FFD700" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M30 50 L22 76 M30 50 L38 76" stroke="#FFD700" stroke-width="6" stroke-linecap="round"/></svg></div><div class="pname">Cleide Santos</div><div class="pval">578 un · LÍQ 143,1</div><div class="step" style="height:110px">1º</div></div></div></section><section class="card"><h2>Hu (Shipping) <span class="meta">Meta 130 un/h</span></h2><div class="podium"><div class="pcol"><div class="pfig"><svg viewBox="0 0 60 80" width="54" height="72" aria-hidden="true"><circle cx="30" cy="13" r="9" fill="#C0C0C0"/><path d="M30 25 L30 50" stroke="#C0C0C0" stroke-width="8" stroke-linecap="round"/><path d="M30 33 L17 22 L11 9" stroke="#C0C0C0" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M30 33 L43 22 L49 9" stroke="#C0C0C0" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M30 50 L22 76 M30 50 L38 76" stroke="#C0C0C0" stroke-width="6" stroke-linecap="round"/></svg></div><div class="pname">Julia Silva</div><div class="pval">743 un · LÍQ 582,7</div><div class="step" style="height:80px">2º</div></div><div class="pcol"><div class="pfig"><svg viewBox="0 0 60 80" width="54" height="72" aria-hidden="true"><circle cx="30" cy="13" r="9" fill="#FFD700"/><path d="M30 25 L30 50" stroke="#FFD700" stroke-width="8" stroke-linecap="round"/><path d="M30 33 L17 22 L11 9" stroke="#FFD700" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M30 33 L43 22 L49 9" stroke="#FFD700" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M30 50 L22 76 M30 50 L38 76" stroke="#FFD700" stroke-width="6" stroke-linecap="round"/></svg></div><div class="pname">Anderson Lima</div><div class="pval">1.373 un · LÍQ 264,9</div><div class="step" style="height:110px">1º</div></div><div class="pcol"><div class="pfig"><svg viewBox="0 0 60 80" width="54" height="72" aria-hidden="true"><circle cx="30" cy="13" r="9" fill="#CD7F32"/><path d="M30 25 L30 50" stroke="#CD7F32" stroke-width="8" stroke-linecap="round"/><path d="M30 33 L17 22 L11 9" stroke="#CD7F32" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M30 33 L43 22 L49 9" stroke="#CD7F32" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M30 50 L22 76 M30 50 L38 76" stroke="#CD7F32" stroke-width="6" stroke-linecap="round"/></svg></div><div class="pname">Hilda Santos</div><div class="pval">742 un · LÍQ 168,1</div><div class="step" style="height:60px">3º</div></div></div></section><section class="card"><h2>Picking SIOC <span class="meta">Meta 75 un/h</span></h2><div class="podium"><div class="pcol"><div class="pfig"><svg viewBox="0 0 60 80" width="54" height="72" aria-hidden="true"><circle cx="30" cy="13" r="9" fill="#C0C0C0"/><path d="M30 25 L30 50" stroke="#C0C0C0" stroke-width="8" stroke-linecap="round"/><path d="M30 33 L17 22 L11 9" stroke="#C0C0C0" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M30 33 L43 22 L49 9" stroke="#C0C0C0" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M30 50 L22 76 M30 50 L38 76" stroke="#C0C0C0" stroke-width="6" stroke-linecap="round"/></svg></div><div class="pname">Cleiton Oliveira</div><div class="pval">503 un · LÍQ 92,1</div><div class="step" style="height:80px">2º</div></div><div class="pcol"><div class="pfig"><svg viewBox="0 0 60 80" width="54" height="72" aria-hidden="true"><circle cx="30" cy="13" r="9" fill="#FFD700"/><path d="M30 25 L30 50" stroke="#FFD700" stroke-width="8" stroke-linecap="round"/><path d="M30 33 L17 22 L11 9" stroke="#FFD700" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M30 33 L43 22 L49 9" stroke="#FFD700" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M30 50 L22 76 M30 50 L38 76" stroke="#FFD700" stroke-width="6" stroke-linecap="round"/></svg></div><div class="pname">Paulo Silva</div><div class="pval">535 un · LÍQ 114,0</div><div class="step" style="height:110px">1º</div></div><div class="pcol"><div class="pfig"><svg viewBox="0 0 60 80" width="54" height="72" aria-hidden="true"><circle cx="30" cy="13" r="9" fill="#CD7F32"/><path d="M30 25 L30 50" stroke="#CD7F32" stroke-width="8" stroke-linecap="round"/><path d="M30 33 L17 22 L11 9" stroke="#CD7F32" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M30 33 L43 22 L49 9" stroke="#CD7F32" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M30 50 L22 76 M30 50 L38 76" stroke="#CD7F32" stroke-width="6" stroke-linecap="round"/></svg></div><div class="pname">Danilo Araujo</div><div class="pval">480 un · LÍQ 92,8</div><div class="step" style="height:60px">3º</div></div></div></section><section class="card"><h2>Picking Leves</h2><div class="podium"><div class="pcol"><div class="pfig"><svg viewBox="0 0 60 80" width="54" height="72" aria-hidden="true"><circle cx="30" cy="13" r="9" fill="#C0C0C0"/><path d="M30 25 L30 50" stroke="#C0C0C0" stroke-width="8" stroke-linecap="round"/><path d="M30 33 L17 22 L11 9" stroke="#C0C0C0" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M30 33 L43 22 L49 9" stroke="#C0C0C0" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M30 50 L22 76 M30 50 L38 76" stroke="#C0C0C0" stroke-width="6" stroke-linecap="round"/></svg></div><div class="pname">Gustavo Nogueira</div><div class="pval">272 un · LÍQ 183,5</div><div class="step" style="height:80px">2º</div></div><div class="pcol"><div class="pfig"><svg viewBox="0 0 60 80" width="54" height="72" aria-hidden="true"><circle cx="30" cy="13" r="9" fill="#FFD700"/><path d="M30 25 L30 50" stroke="#FFD700" stroke-width="8" stroke-linecap="round"/><path d="M30 33 L17 22 L11 9" stroke="#FFD700" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M30 33 L43 22 L49 9" stroke="#FFD700" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M30 50 L22 76 M30 50 L38 76" stroke="#FFD700" stroke-width="6" stroke-linecap="round"/></svg></div><div class="pname">Thamara Paz</div><div class="pval">302 un · LÍQ 201,7</div><div class="step" style="height:110px">1º</div></div><div class="pcol"><div class="pfig"><svg viewBox="0 0 60 80" width="54" height="72" aria-hidden="true"><circle cx="30" cy="13" r="9" fill="#CD7F32"/><path d="M30 25 L30 50" stroke="#CD7F32" stroke-width="8" stroke-linecap="round"/><path d="M30 33 L17 22 L11 9" stroke="#CD7F32" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M30 33 L43 22 L49 9" stroke="#CD7F32" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M30 50 L22 76 M30 50 L38 76" stroke="#CD7F32" stroke-width="6" stroke-linecap="round"/></svg></div><div class="pname">Bruno Silva</div><div class="pval">186 un · LÍQ 109,0</div><div class="step" style="height:60px">3º</div></div></div></section><section class="card"><h2>Picking Single RK</h2><div class="podium"><div class="pcol"><div class="pfig"><svg viewBox="0 0 60 80" width="54" height="72" aria-hidden="true"><circle cx="30" cy="13" r="9" fill="#C0C0C0"/><path d="M30 25 L30 50" stroke="#C0C0C0" stroke-width="8" stroke-linecap="round"/><path d="M30 33 L17 22 L11 9" stroke="#C0C0C0" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M30 33 L43 22 L49 9" stroke="#C0C0C0" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M30 50 L22 76 M30 50 L38 76" stroke="#C0C0C0" stroke-width="6" stroke-linecap="round"/></svg></div><div class="pname">Italo Lima</div><div class="pval">155 un · LÍQ 92,9</div><div class="step" style="height:80px">2º</div></div><div class="pcol"><div class="pfig"><svg viewBox="0 0 60 80" width="54" height="72" aria-hidden="true"><circle cx="30" cy="13" r="9" fill="#FFD700"/><path d="M30 25 L30 50" stroke="#FFD700" stroke-width="8" stroke-linecap="round"/><path d="M30 33 L17 22 L11 9" stroke="#FFD700" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M30 33 L43 22 L49 9" stroke="#FFD700" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M30 50 L22 76 M30 50 L38 76" stroke="#FFD700" stroke-width="6" stroke-linecap="round"/></svg></div><div class="pname">Emerson Silva</div><div class="pval">362 un · LÍQ 82,3</div><div class="step" style="height:110px">1º</div></div><div class="pcol"><div class="pfig"><svg viewBox="0 0 60 80" width="54" height="72" aria-hidden="true"><circle cx="30" cy="13" r="9" fill="#CD7F32"/><path d="M30 25 L30 50" stroke="#CD7F32" stroke-width="8" stroke-linecap="round"/><path d="M30 33 L17 22 L11 9" stroke="#CD7F32" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M30 33 L43 22 L49 9" stroke="#CD7F32" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M30 50 L22 76 M30 50 L38 76" stroke="#CD7F32" stroke-width="6" stroke-linecap="round"/></svg></div><div class="pname">Rafaela Lira</div><div class="pval">39 un · LÍQ 42,0</div><div class="step" style="height:60px">3º</div></div></div></section><section class="card"><h2>Picking Single Leves</h2><div class="podium"><div class="pcol"><div class="pfig"><svg viewBox="0 0 60 80" width="54" height="72" aria-hidden="true"><circle cx="30" cy="13" r="9" fill="#FFD700"/><path d="M30 25 L30 50" stroke="#FFD700" stroke-width="8" stroke-linecap="round"/><path d="M30 33 L17 22 L11 9" stroke="#FFD700" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M30 33 L43 22 L49 9" stroke="#FFD700" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M30 50 L22 76 M30 50 L38 76" stroke="#FFD700" stroke-width="6" stroke-linecap="round"/></svg></div><div class="pname">Emerson Silva</div><div class="pval">2 un · LÍQ 22,4</div><div class="step" style="height:110px">1º</div></div></div><p class="note">Só um operador com unidades no processo neste turno.</p></section></section>
+<section class="sec"><h2>Quem bateu a meta, hora a hora</h2>
+<div class="legend"><span class="sw" style="background:#00A650"></span>Bateram (verde) <span class="sw" style="background:#9aa0aa"></span>Não bateram (cinza)</div>
+<div class="chartbox"><h3>Packing — % que bateu a meta (105 un/h)</h3><div class="chart"><div class="ccol"><div class="cnum">–</div><div class="cbar-wrap"></div><div class="cnames"></div><div class="chl">23H</div></div><div class="ccol"><div class="cnum">0/1</div><div class="cbar-wrap"><div class="cbar" style="height:0%"></div></div><div class="chl">00H</div><div class="cnames"><div class="ng"></div><div class="nc"><span class="nmc">Cleide</span></div></div></div><div class="ccol"><div class="cnum">0/1</div><div class="cbar-wrap"><div class="cbar" style="height:0%"></div></div><div class="chl">01H</div><div class="cnames"><div class="ng"></div><div class="nc"><span class="nmc">Cleide</span></div></div></div><div class="ccol"><div class="cnum">0/1</div><div class="cbar-wrap"><div class="cbar" style="height:0%"></div></div><div class="chl">02H</div><div class="cnames"><div class="ng"></div><div class="nc"><span class="nmc">Cleide</span></div></div></div><div class="ccol"><div class="cnum">1/2</div><div class="cbar-wrap"><div class="cbar" style="height:50%"></div></div><div class="chl">04H</div><div class="cnames"><div class="ng"><span class="nmg">Cleide</span></div><div class="nc"><span class="nmc">Tatiane</span></div></div></div><div class="ccol"><div class="cnum">0/2</div><div class="cbar-wrap"><div class="cbar" style="height:0%"></div></div><div class="chl">05H</div><div class="cnames"><div class="ng"></div><div class="nc"><span class="nmc">Cleide</span><span class="nmc">Tatiane</span></div></div></div><div class="ccol"><div class="cnum">0/1</div><div class="cbar-wrap"><div class="cbar" style="height:0%"></div></div><div class="chl">06H</div><div class="cnames"><div class="ng"></div><div class="nc"><span class="nmc">Cleide</span></div></div></div><div class="ccol"><div class="cnum">0/1</div><div class="cbar-wrap"><div class="cbar" style="height:0%"></div></div><div class="chl">07H</div><div class="cnames"><div class="ng"></div><div class="nc"><span class="nmc">Cleide</span></div></div></div></div></div><div class="chartbox"><h3>Hu (Shipping) — % que bateu a meta (130 un/h)</h3><div class="chart"><div class="ccol"><div class="cnum">1/3</div><div class="cbar-wrap"><div class="cbar" style="height:33%"></div></div><div class="chl">23H</div><div class="cnames"><div class="ng"><span class="nmg">Anderson</span></div><div class="nc"><span class="nmc">Hilda</span><span class="nmc">Jose</span></div></div></div><div class="ccol"><div class="cnum">1/3</div><div class="cbar-wrap"><div class="cbar" style="height:33%"></div></div><div class="chl">00H</div><div class="cnames"><div class="ng"><span class="nmg">Anderson</span></div><div class="nc"><span class="nmc">Hilda</span><span class="nmc">Jose</span></div></div></div><div class="ccol"><div class="cnum">2/5</div><div class="cbar-wrap"><div class="cbar" style="height:40%"></div></div><div class="chl">01H</div><div class="cnames"><div class="ng"><span class="nmg">Anderson</span><span class="nmg">Julia</span></div><div class="nc"><span class="nmc">Hilda</span><span class="nmc">Jose</span><span class="nmc">Gleybson</span></div></div></div><div class="ccol"><div class="cnum">1/6</div><div class="cbar-wrap"><div class="cbar" style="height:17%"></div></div><div class="chl">02H</div><div class="cnames"><div class="ng"><span class="nmg">Anderson</span></div><div class="nc"><span class="nmc">Julia</span><span class="nmc">Hilda</span><span class="nmc">Jose</span><span class="nmc">Gleybson</span><span class="nmc">Renan</span></div></div></div><div class="ccol"><div class="cnum">1/6</div><div class="cbar-wrap"><div class="cbar" style="height:17%"></div></div><div class="chl">04H</div><div class="cnames"><div class="ng"><span class="nmg">Anderson</span></div><div class="nc"><span class="nmc">Julia</span><span class="nmc">Hilda</span><span class="nmc">Jose</span><span class="nmc">Gleybson</span><span class="nmc">Renan</span></div></div></div><div class="ccol"><div class="cnum">3/8</div><div class="cbar-wrap"><div class="cbar" style="height:38%"></div></div><div class="chl">05H</div><div class="cnames"><div class="ng"><span class="nmg">Anderson</span><span class="nmg">Julia</span><span class="nmg">Renan</span></div><div class="nc"><span class="nmc">Hilda</span><span class="nmc">Jose</span><span class="nmc">Gleybson</span><span class="nmc">Cleyton</span><span class="nmc">Tatiane</span></div></div></div><div class="ccol"><div class="cnum">1/9</div><div class="cbar-wrap"><div class="cbar" style="height:11%"></div></div><div class="chl">06H</div><div class="cnames"><div class="ng"><span class="nmg">Anderson</span></div><div class="nc"><span class="nmc">Julia</span><span class="nmc">Hilda</span><span class="nmc">Jose</span><span class="nmc">Gleybson</span><span class="nmc">Cleyton</span><span class="nmc">Thamara</span><span class="nmc">Tatiane</span><span class="nmc">Gustavo</span></div></div></div><div class="ccol"><div class="cnum">1/8</div><div class="cbar-wrap"><div class="cbar" style="height:12%"></div></div><div class="chl">07H</div><div class="cnames"><div class="ng"><span class="nmg">Anderson</span></div><div class="nc"><span class="nmc">Julia</span><span class="nmc">Hilda</span><span class="nmc">Jose</span><span class="nmc">Gleybson</span><span class="nmc">Renan</span><span class="nmc">Cleyton</span><span class="nmc">Tatiane</span></div></div></div></div></div><div class="chartbox"><h3>Picking SIOC — % que bateu a meta (75 un/h)</h3><div class="chart"><div class="ccol"><div class="cnum">–</div><div class="cbar-wrap"></div><div class="cnames"></div><div class="chl">23H</div></div><div class="ccol"><div class="cnum">2/13</div><div class="cbar-wrap"><div class="cbar" style="height:15%"></div></div><div class="chl">00H</div><div class="cnames"><div class="ng"><span class="nmg">Paulo</span><span class="nmg">Pedro</span></div><div class="nc"><span class="nmc">Cleiton</span><span class="nmc">Danilo</span><span class="nmc">Joabe</span><span class="nmc">Deyvson</span><span class="nmc">Gustavo</span><span class="nmc">Thamara</span><span class="nmc">Bruno</span><span class="nmc">Italo</span><span class="nmc">Wandry</span><span class="nmc">Thayna</span><span class="nmc">Emerson</span></div></div></div><div class="ccol"><div class="cnum">3/11</div><div class="cbar-wrap"><div class="cbar" style="height:27%"></div></div><div class="chl">01H</div><div class="cnames"><div class="ng"><span class="nmg">Danilo</span><span class="nmg">Joabe</span><span class="nmg">Deyvson</span></div><div class="nc"><span class="nmc">Paulo</span><span class="nmc">Cleiton</span><span class="nmc">Pedro</span><span class="nmc">Gustavo</span><span class="nmc">Thamara</span><span class="nmc">Bruno</span><span class="nmc">Wandry</span><span class="nmc">Thayna</span></div></div></div><div class="ccol"><div class="cnum">2/11</div><div class="cbar-wrap"><div class="cbar" style="height:18%"></div></div><div class="chl">02H</div><div class="cnames"><div class="ng"><span class="nmg">Cleiton</span><span class="nmg">Joabe</span></div><div class="nc"><span class="nmc">Paulo</span><span class="nmc">Danilo</span><span class="nmc">Deyvson</span><span class="nmc">Pedro</span><span class="nmc">Gustavo</span><span class="nmc">Thamara</span><span class="nmc">Bruno</span><span class="nmc">Wandry</span><span class="nmc">Thayna</span></div></div></div><div class="ccol"><div class="cnum">1/11</div><div class="cbar-wrap"><div class="cbar" style="height:9%"></div></div><div class="chl">04H</div><div class="cnames"><div class="ng"><span class="nmg">Paulo</span></div><div class="nc"><span class="nmc">Cleiton</span><span class="nmc">Danilo</span><span class="nmc">Joabe</span><span class="nmc">Deyvson</span><span class="nmc">Pedro</span><span class="nmc">Gustavo</span><span class="nmc">Thamara</span><span class="nmc">Bruno</span><span class="nmc">Wandry</span><span class="nmc">Thayna</span></div></div></div><div class="ccol"><div class="cnum">1/12</div><div class="cbar-wrap"><div class="cbar" style="height:8%"></div></div><div class="chl">05H</div><div class="cnames"><div class="ng"><span class="nmg">Paulo</span></div><div class="nc"><span class="nmc">Cleiton</span><span class="nmc">Danilo</span><span class="nmc">Joabe</span><span class="nmc">Deyvson</span><span class="nmc">Pedro</span><span class="nmc">Gustavo</span><span class="nmc">Thamara</span><span class="nmc">Bruno</span><span class="nmc">Italo</span><span class="nmc">Wandry</span><span class="nmc">Cleyton</span></div></div></div><div class="ccol"><div class="cnum">4/5</div><div class="cbar-wrap"><div class="cbar" style="height:80%"></div></div><div class="chl">06H</div><div class="cnames"><div class="ng"><span class="nmg">Paulo</span><span class="nmg">Cleiton</span><span class="nmg">Danilo</span><span class="nmg">Italo</span></div><div class="nc"><span class="nmc">Joabe</span></div></div></div><div class="ccol"><div class="cnum">0/5</div><div class="cbar-wrap"><div class="cbar" style="height:0%"></div></div><div class="chl">07H</div><div class="cnames"><div class="ng"></div><div class="nc"><span class="nmc">Paulo</span><span class="nmc">Cleiton</span><span class="nmc">Danilo</span><span class="nmc">Joabe</span><span class="nmc">Italo</span></div></div></div></div></div></section>
+<section class="sec"><h2>Tabelas por processo</h2>
+<div class="legend">Cores: <span class="sw" style="background:var(--g)"></span>Verde = unidades ≥ meta <span class="sw" style="background:var(--y)"></span>Amarelo = ≥ 90% da meta <span class="sw" style="background:var(--r)"></span>Vermelho = abaixo de 90%. Sem cor: 23H, processos sem meta e horas sem registro (–).</div>
+<section class="card"><h2>Packing <span class="meta">Meta 105 un/h</span></h2><div class="tw"><table><colgroup><col style="width:5%"><col style="width:13%"><col style="width:7%"><col style="width:7%"><col style="width:7%"><col style="width:7%"><col style="width:7%"><col style="width:7%"><col style="width:7%"><col style="width:7%"><col style="width:7%"><col style="width:10%"><col style="width:9%"></colgroup><thead><tr><th>#</th><th>REPRESENTANTE</th>{hdr}<th>LÍQ.</th><th>TOT</th></tr></thead><tbody><tr><td class="rk">🥇</td><td class="nm">Cleide Santos</td><td class="num ">0</td><td class="num r">64</td><td class="num r">87</td><td class="num y">97</td><td class="num r">0</td><td class="num g">119</td><td class="num r">87</td><td class="num y">95</td><td class="num r">29</td><td class="num liq">143,1</td><td class="num tot">578</td></tr><tr><td class="rk">🥈</td><td class="nm">Tatiane Silva</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num r">5</td><td class="num r">29</td><td class="num nd">–</td><td class="num nd">–</td><td class="num liq">117,0</td><td class="num tot">34</td></tr><tr class="totrow"><td class="rk"></td><td class="nm">Total por hora</td><td class="num">0</td><td class="num">64</td><td class="num">87</td><td class="num">97</td><td class="num">0</td><td class="num">124</td><td class="num">116</td><td class="num">95</td><td class="num">29</td><td class="num liq">141,4</td><td class="num tot">612</td></tr></tbody></table></div></section><section class="card"><h2>Hu (Shipping) <span class="meta">Meta 130 un/h</span></h2><div class="tw"><table><colgroup><col style="width:5%"><col style="width:13%"><col style="width:7%"><col style="width:7%"><col style="width:7%"><col style="width:7%"><col style="width:7%"><col style="width:7%"><col style="width:7%"><col style="width:7%"><col style="width:7%"><col style="width:10%"><col style="width:9%"></colgroup><thead><tr><th>#</th><th>REPRESENTANTE</th>{hdr}<th>LÍQ.</th><th>TOT</th></tr></thead><tbody><tr><td class="rk">🥇</td><td class="nm">Anderson Lima</td><td class="num ">157</td><td class="num g">165</td><td class="num g">228</td><td class="num g">136</td><td class="num r">0</td><td class="num g">161</td><td class="num g">188</td><td class="num g">166</td><td class="num g">172</td><td class="num liq">264,9</td><td class="num tot">1.373</td></tr><tr><td class="rk">🥈</td><td class="nm">Julia Silva</td><td class="num ">0</td><td class="num nd">–</td><td class="num g">506</td><td class="num r">27</td><td class="num nd">–</td><td class="num r">25</td><td class="num g">148</td><td class="num r">35</td><td class="num r">2</td><td class="num liq">582,7</td><td class="num tot">743</td></tr><tr><td class="rk">🥉</td><td class="nm">Hilda Santos</td><td class="num ">57</td><td class="num r">101</td><td class="num r">115</td><td class="num y">124</td><td class="num r">0</td><td class="num r">100</td><td class="num r">108</td><td class="num r">73</td><td class="num r">64</td><td class="num liq">168,1</td><td class="num tot">742</td></tr><tr><td class="rk">4</td><td class="nm">Jose Amaral</td><td class="num ">67</td><td class="num r">65</td><td class="num y">125</td><td class="num r">85</td><td class="num r">0</td><td class="num r">71</td><td class="num r">65</td><td class="num r">24</td><td class="num r">3</td><td class="num liq">181,8</td><td class="num tot">505</td></tr><tr><td class="rk">5</td><td class="nm">Gleybson Silva</td><td class="num ">0</td><td class="num nd">–</td><td class="num r">75</td><td class="num r">75</td><td class="num nd">–</td><td class="num r">90</td><td class="num r">104</td><td class="num r">82</td><td class="num r">15</td><td class="num liq">173,5</td><td class="num tot">441</td></tr><tr><td class="rk">6</td><td class="nm">Renan Silva</td><td class="num ">0</td><td class="num nd">–</td><td class="num nd">–</td><td class="num r">98</td><td class="num r">0</td><td class="num r">64</td><td class="num g">136</td><td class="num nd">–</td><td class="num r">1</td><td class="num liq">207,1</td><td class="num tot">299</td></tr><tr><td class="rk">7</td><td class="nm">Cleyton Gusmão</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num r">5</td><td class="num r">101</td><td class="num r">32</td><td class="num liq">200,6</td><td class="num tot">138</td></tr><tr><td class="rk">8</td><td class="nm">Thamara Paz</td><td class="num nd">–</td><td class="num r">0</td><td class="num r">0</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num r">0</td><td class="num r">65</td><td class="num nd">–</td><td class="num liq">206,7</td><td class="num tot">65</td></tr><tr><td class="rk">9</td><td class="nm">Tatiane Silva</td><td class="num ">0</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num r">16</td><td class="num r">22</td><td class="num r">1</td><td class="num liq">156,7</td><td class="num tot">39</td></tr><tr><td class="rk">10</td><td class="nm">Gustavo Nogueira</td><td class="num nd">–</td><td class="num r">0</td><td class="num r">0</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num r">31</td><td class="num nd">–</td><td class="num liq">206,3</td><td class="num tot">31</td></tr><tr class="totrow"><td class="rk"></td><td class="nm">Total por hora</td><td class="num">281</td><td class="num">331</td><td class="num">1.049</td><td class="num">545</td><td class="num">0</td><td class="num">511</td><td class="num">770</td><td class="num">599</td><td class="num">290</td><td class="num liq">229,9</td><td class="num tot">4.376</td></tr></tbody></table></div></section><section class="card"><h2>Picking SIOC <span class="meta">Meta 75 un/h</span></h2><div class="tw"><table><colgroup><col style="width:5%"><col style="width:13%"><col style="width:7%"><col style="width:7%"><col style="width:7%"><col style="width:7%"><col style="width:7%"><col style="width:7%"><col style="width:7%"><col style="width:7%"><col style="width:7%"><col style="width:10%"><col style="width:9%"></colgroup><thead><tr><th>#</th><th>REPRESENTANTE</th>{hdr}<th>LÍQ.</th><th>TOT</th></tr></thead><tbody><tr><td class="rk">🥇</td><td class="nm">Paulo Silva</td><td class="num nd">–</td><td class="num g">78</td><td class="num r">50</td><td class="num r">17</td><td class="num r">25</td><td class="num g">106</td><td class="num g">99</td><td class="num g">91</td><td class="num y">69</td><td class="num liq">114,0</td><td class="num tot">535</td></tr><tr><td class="rk">🥈</td><td class="nm">Cleiton Oliveira</td><td class="num ">0</td><td class="num r">64</td><td class="num r">66</td><td class="num g">89</td><td class="num r">2</td><td class="num r">55</td><td class="num y">71</td><td class="num g">93</td><td class="num r">63</td><td class="num liq">92,1</td><td class="num tot">503</td></tr><tr><td class="rk">🥉</td><td class="nm">Danilo Araujo</td><td class="num nd">–</td><td class="num r">63</td><td class="num g">95</td><td class="num y">73</td><td class="num nd">–</td><td class="num r">52</td><td class="num r">55</td><td class="num g">86</td><td class="num r">56</td><td class="num liq">92,8</td><td class="num tot">480</td></tr><tr><td class="rk">4</td><td class="nm">Joabe Junior</td><td class="num nd">–</td><td class="num y">71</td><td class="num g">94</td><td class="num g">88</td><td class="num r">0</td><td class="num r">45</td><td class="num r">46</td><td class="num r">60</td><td class="num r">40</td><td class="num liq">102,7</td><td class="num tot">444</td></tr><tr><td class="rk">5</td><td class="nm">Deyvson Silva</td><td class="num nd">–</td><td class="num r">53</td><td class="num g">85</td><td class="num r">65</td><td class="num nd">–</td><td class="num r">49</td><td class="num r">64</td><td class="num r">0</td><td class="num nd">–</td><td class="num liq">89,0</td><td class="num tot">316</td></tr><tr><td class="rk">6</td><td class="nm">Pedro Silva</td><td class="num nd">–</td><td class="num g">78</td><td class="num y">69</td><td class="num r">59</td><td class="num nd">–</td><td class="num r">56</td><td class="num r">32</td><td class="num nd">–</td><td class="num nd">–</td><td class="num liq">88,3</td><td class="num tot">294</td></tr><tr><td class="rk">7</td><td class="nm">Gustavo Nogueira</td><td class="num nd">–</td><td class="num r">49</td><td class="num y">72</td><td class="num y">69</td><td class="num nd">–</td><td class="num r">45</td><td class="num r">57</td><td class="num r">0</td><td class="num nd">–</td><td class="num liq">83,6</td><td class="num tot">292</td></tr><tr><td class="rk">8</td><td class="nm">Thamara Paz</td><td class="num nd">–</td><td class="num r">43</td><td class="num r">39</td><td class="num r">62</td><td class="num nd">–</td><td class="num r">67</td><td class="num r">44</td><td class="num nd">–</td><td class="num nd">–</td><td class="num liq">81,8</td><td class="num tot">255</td></tr><tr><td class="rk">9</td><td class="nm">Bruno Silva</td><td class="num nd">–</td><td class="num r">51</td><td class="num r">42</td><td class="num r">38</td><td class="num nd">–</td><td class="num r">47</td><td class="num r">59</td><td class="num nd">–</td><td class="num nd">–</td><td class="num liq">70,4</td><td class="num tot">237</td></tr><tr><td class="rk">10</td><td class="nm">Italo Lima</td><td class="num nd">–</td><td class="num r">4</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num r">35</td><td class="num g">117</td><td class="num r">52</td><td class="num liq">124,0</td><td class="num tot">208</td></tr><tr><td class="rk">11</td><td class="nm">Wandry Franca</td><td class="num nd">–</td><td class="num r">45</td><td class="num r">46</td><td class="num r">16</td><td class="num nd">–</td><td class="num r">11</td><td class="num r">45</td><td class="num nd">–</td><td class="num nd">–</td><td class="num liq">85,5</td><td class="num tot">163</td></tr><tr><td class="rk">12</td><td class="nm">Thayna Lira</td><td class="num nd">–</td><td class="num r">24</td><td class="num y">70</td><td class="num r">34</td><td class="num nd">–</td><td class="num r">6</td><td class="num r">0</td><td class="num nd">–</td><td class="num nd">–</td><td class="num liq">93,9</td><td class="num tot">134</td></tr><tr><td class="rk">13</td><td class="nm">Cleyton Gusmão</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num r">6</td><td class="num nd">–</td><td class="num nd">–</td><td class="num liq">50,6</td><td class="num tot">6</td></tr><tr><td class="rk">14</td><td class="nm">Emerson Silva</td><td class="num ">0</td><td class="num r">2</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num liq">43,4</td><td class="num tot">2</td></tr><tr class="totrow"><td class="rk"></td><td class="nm">Total por hora</td><td class="num">0</td><td class="num">625</td><td class="num">728</td><td class="num">610</td><td class="num">27</td><td class="num">539</td><td class="num">613</td><td class="num">447</td><td class="num">280</td><td class="num liq">92,8</td><td class="num tot">3.869</td></tr></tbody></table></div></section><section class="card"><h2>Picking Leves</h2><div class="tw"><table><colgroup><col style="width:5%"><col style="width:13%"><col style="width:7%"><col style="width:7%"><col style="width:7%"><col style="width:7%"><col style="width:7%"><col style="width:7%"><col style="width:7%"><col style="width:7%"><col style="width:7%"><col style="width:10%"><col style="width:9%"></colgroup><thead><tr><th>#</th><th>REPRESENTANTE</th>{hdr}<th>LÍQ.</th><th>TOT</th></tr></thead><tbody><tr><td class="rk">🥇</td><td class="nm">Thamara Paz</td><td class="num ">93</td><td class="num ">0</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num ">76</td><td class="num ">133</td><td class="num liq">201,7</td><td class="num tot">302</td></tr><tr><td class="rk">🥈</td><td class="nm">Gustavo Nogueira</td><td class="num ">109</td><td class="num ">0</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num ">66</td><td class="num ">97</td><td class="num liq">183,5</td><td class="num tot">272</td></tr><tr><td class="rk">🥉</td><td class="nm">Bruno Silva</td><td class="num ">43</td><td class="num ">0</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num ">66</td><td class="num ">77</td><td class="num liq">109,0</td><td class="num tot">186</td></tr><tr><td class="rk">4</td><td class="nm">Pedro Silva</td><td class="num ">67</td><td class="num ">0</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num ">34</td><td class="num ">22</td><td class="num liq">107,7</td><td class="num tot">123</td></tr><tr><td class="rk">5</td><td class="nm">Deyvson Silva</td><td class="num ">37</td><td class="num ">0</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num ">41</td><td class="num ">33</td><td class="num liq">123,4</td><td class="num tot">111</td></tr><tr><td class="rk">6</td><td class="nm">Cleiton Oliveira</td><td class="num ">91</td><td class="num ">0</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num liq">228,0</td><td class="num tot">91</td></tr><tr><td class="rk">7</td><td class="nm">Wandry Franca</td><td class="num ">40</td><td class="num ">0</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num ">17</td><td class="num ">32</td><td class="num liq">101,3</td><td class="num tot">89</td></tr><tr><td class="rk">8</td><td class="nm">Emerson Silva</td><td class="num ">76</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num liq">166,5</td><td class="num tot">76</td></tr><tr><td class="rk">9</td><td class="nm">Danilo Araujo</td><td class="num ">73</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num liq">159,4</td><td class="num tot">73</td></tr><tr><td class="rk">10</td><td class="nm">Thayna Lira</td><td class="num ">36</td><td class="num ">0</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num ">17</td><td class="num ">17</td><td class="num liq">84,0</td><td class="num tot">70</td></tr><tr><td class="rk">11</td><td class="nm">Paulo Silva</td><td class="num ">63</td><td class="num ">0</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num liq">168,3</td><td class="num tot">63</td></tr><tr><td class="rk">12</td><td class="nm">Italo Lima</td><td class="num ">60</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num liq">149,8</td><td class="num tot">60</td></tr><tr><td class="rk">13</td><td class="nm">Joabe Junior</td><td class="num ">38</td><td class="num ">0</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num liq">108,4</td><td class="num tot">38</td></tr><tr><td class="rk">14</td><td class="nm">Rafaela Lira</td><td class="num ">23</td><td class="num ">0</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num liq">123,6</td><td class="num tot">23</td></tr><tr class="totrow"><td class="rk"></td><td class="nm">Total por hora</td><td class="num">849</td><td class="num">0</td><td class="num">–</td><td class="num">–</td><td class="num">–</td><td class="num">–</td><td class="num">–</td><td class="num">317</td><td class="num">411</td><td class="num liq">142,5</td><td class="num tot">1.577</td></tr></tbody></table></div></section><section class="card"><h2>Picking Single RK</h2><div class="tw"><table><colgroup><col style="width:5%"><col style="width:13%"><col style="width:7%"><col style="width:7%"><col style="width:7%"><col style="width:7%"><col style="width:7%"><col style="width:7%"><col style="width:7%"><col style="width:7%"><col style="width:7%"><col style="width:10%"><col style="width:9%"></colgroup><thead><tr><th>#</th><th>REPRESENTANTE</th>{hdr}<th>LÍQ.</th><th>TOT</th></tr></thead><tbody><tr><td class="rk">🥇</td><td class="nm">Emerson Silva</td><td class="num nd">–</td><td class="num ">86</td><td class="num ">52</td><td class="num nd">–</td><td class="num ">1</td><td class="num ">81</td><td class="num ">45</td><td class="num ">69</td><td class="num ">28</td><td class="num liq">82,3</td><td class="num tot">362</td></tr><tr><td class="rk">🥈</td><td class="nm">Italo Lima</td><td class="num nd">–</td><td class="num ">39</td><td class="num ">21</td><td class="num ">58</td><td class="num nd">–</td><td class="num ">3</td><td class="num ">34</td><td class="num nd">–</td><td class="num nd">–</td><td class="num liq">92,9</td><td class="num tot">155</td></tr><tr><td class="rk">🥉</td><td class="nm">Rafaela Lira</td><td class="num nd">–</td><td class="num ">18</td><td class="num ">19</td><td class="num ">2</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num liq">42,0</td><td class="num tot">39</td></tr><tr><td class="rk">4</td><td class="nm">Cleyton Gusmão</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num ">31</td><td class="num ">2</td><td class="num nd">–</td><td class="num nd">–</td><td class="num liq">56,3</td><td class="num tot">33</td></tr><tr><td class="rk">5</td><td class="nm">Paulo Silva</td><td class="num nd">–</td><td class="num ">4</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num liq">34,8</td><td class="num tot">4</td></tr><tr><td class="rk">6</td><td class="nm">Thayna Lira</td><td class="num nd">–</td><td class="num ">4</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num liq">53,9</td><td class="num tot">4</td></tr><tr class="totrow"><td class="rk"></td><td class="nm">Total por hora</td><td class="num">–</td><td class="num">151</td><td class="num">92</td><td class="num">60</td><td class="num">1</td><td class="num">115</td><td class="num">81</td><td class="num">69</td><td class="num">28</td><td class="num liq">76,8</td><td class="num tot">597</td></tr></tbody></table></div></section><section class="card"><h2>Picking Single Leves</h2><div class="tw"><table><colgroup><col style="width:5%"><col style="width:13%"><col style="width:7%"><col style="width:7%"><col style="width:7%"><col style="width:7%"><col style="width:7%"><col style="width:7%"><col style="width:7%"><col style="width:7%"><col style="width:7%"><col style="width:10%"><col style="width:9%"></colgroup><thead><tr><th>#</th><th>REPRESENTANTE</th>{hdr}<th>LÍQ.</th><th>TOT</th></tr></thead><tbody><tr><td class="rk">🥇</td><td class="nm">Emerson Silva</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num nd">–</td><td class="num ">2</td><td class="num nd">–</td><td class="num liq">22,4</td><td class="num tot">2</td></tr><tr class="totrow"><td class="rk"></td><td class="nm">Total por hora</td><td class="num">–</td><td class="num">–</td><td class="num">–</td><td class="num">–</td><td class="num">–</td><td class="num">–</td><td class="num">–</td><td class="num">2</td><td class="num">–</td><td class="num liq">22,4</td><td class="num tot">2</td></tr></tbody></table></div></section></section>
+</div>
+<footer>Legenda: células mostram unidades processadas na hora. LÍQ. = unidades ÷ horas efetivas no turno. TOT = unidades no turno. Janela: 30/11 23H até 01/12 06:59 (D0-1 23H até D0 06:59). Gerado a partir de DM_OPS_ONE_POLARIS.</footer>
 <script>
-const DATA = {
-  packing:{title:'Packing',meta:105,rows:[
-    {n:'Cleide Santos',u:[0,0,89,107,0,69,63,38,30],tot:396,dur:3.09}
-  ]},
-  hu:{title:'Hu (Shipping)',meta:130,rows:[
-    {n:'Yuri Albuquerque',u:[55,120,92,151,0,85,156,85,31],tot:775,dur:3.742},
-    {n:'Renan Silva',u:[84,66,127,82,0,88,88,108,15],tot:658,dur:3.029},
-    {n:'Hilda Santos',u:[107,116,70,60,0,74,21,50,30],tot:528,dur:3.507},
-    {n:'Jailson Silva',u:[0,51,79,66,0,39,233,58,0],tot:526,dur:2.462},
-    {n:'Cleide Santos',u:[78,101,0,0,0,0,20,0,0],tot:199,dur:1.21},
-    {n:'Emerson Silva',u:[0,0,43,12,0,0,109,0,0],tot:164,dur:0.765},
-    {n:'Maria Costa',u:[0,0,70,5,0,0,39,0,0],tot:114,dur:0.71},
-    {n:'Kaio Silva',u:[62,0,0,0,0,0,45,0,0],tot:107,dur:0.472},
-    {n:'Deyvson Silva',u:[0,0,75,27,0,0,0,0,0],tot:102,dur:0.461},
-    {n:'Taciana Silva',u:[0,0,63,20,0,0,0,0,0],tot:83,dur:0.538},
-    {n:'Cleiton Oliveira',u:[0,0,31,7,0,0,0,0,0],tot:38,dur:0.302},
-    {n:'Priscila Silva',u:[0,0,0,0,0,0,25,0,0],tot:25,dur:0.134},
-    {n:'Everton Silva',u:[0,0,0,0,0,0,11,0,0],tot:11,dur:0.069},
-    {n:'Ivan Silva',u:[1,0,0,0,0,0,0,0,0],tot:1,dur:0.013}
-  ]},
-  sioc:{title:'Picking SIOC',meta:75,rows:[
-    {n:'Emerson Silva',u:[0,86,35,69,9,82,34,91,68],tot:474,dur:3.765},
-    {n:'Gustavo Nogueira',u:[0,66,55,65,21,11,72,60,51],tot:401,dur:4.865},
-    {n:'Deyvson Silva',u:[0,35,26,37,29,2,76,48,50],tot:303,dur:3.849},
-    {n:'Priscila Silva',u:[0,0,38,64,0,38,34,42,39],tot:255,dur:3.551},
-    {n:'Taciana Silva',u:[0,0,0,31,23,8,69,67,45],tot:243,dur:2.723},
-    {n:'Denis Silva',u:[0,49,40,57,27,28,31,0,0],tot:232,dur:2.251},
-    {n:'Everton Silva',u:[0,41,69,36,0,8,17,21,34],tot:226,dur:2.51},
-    {n:'Maria Costa',u:[0,45,16,0,0,0,0,0,31],tot:92,dur:1.166},
-    {n:'Cleiton Oliveira',u:[0,0,0,23,27,0,36,0,0],tot:86,dur:0.926}
-  ]},
-  leves:{title:'Picking Leves',meta:null,rows:[
-    {n:'Gustavo Nogueira',u:[125,0,0,0,0,0,0,0,0],tot:125,dur:0.633},
-    {n:'Denis Silva',u:[110,0,0,0,0,0,0,0,0],tot:110,dur:0.564},
-    {n:'Emerson Silva',u:[109,0,0,0,0,0,0,0,0],tot:109,dur:0.554},
-    {n:'Everton Silva',u:[79,0,0,0,0,0,0,0,0],tot:79,dur:0.493},
-    {n:'Taciana Silva',u:[78,0,0,0,0,0,0,0,0],tot:78,dur:0.546},
-    {n:'Priscila Silva',u:[71,0,0,0,0,0,0,0,0],tot:71,dur:0.609},
-    {n:'Cleiton Oliveira',u:[61,0,0,0,0,0,0,0,0],tot:61,dur:0.482},
-    {n:'Deyvson Silva',u:[36,0,0,0,0,0,0,0,0],tot:36,dur:0.306}
-  ]},
-  srk:{title:'Picking Single RK',meta:null,rows:[
-    {n:'Priscila Silva',u:[0,54,0,0,0,0,0,0,0],tot:54,dur:0.616},
-    {n:'Everton Silva',u:[0,18,1,3,0,10,21,0,0],tot:53,dur:0.878},
-    {n:'Denis Silva',u:[0,0,43,0,0,0,0,0,0],tot:43,dur:0.461},
-    {n:'Cleiton Oliveira',u:[0,23,7,5,0,0,0,0,0],tot:35,dur:0.637},
-    {n:'Taciana Silva',u:[0,30,0,0,0,0,0,0,0],tot:30,dur:0.367}
-  ]},
-  sleves:{title:'Picking Single Leves',meta:null,rows:[
-    {n:'Deyvson Silva',u:[0,0,0,0,0,0,0,0,2],tot:2,dur:0.081},
-    {n:'Everton Silva',u:[0,0,2,0,0,0,0,0,0],tot:2,dur:0.089}
-  ]}
-};
-
-const HOURS = [23,0,1,2,3,4,5,6,7]; // índice 0 = 23H, 1 = 00H ... 8 = 07H
-const MEDAL = ['🥇','🥈','🥉'];
-const MEDAL_COL = ['#FFD700','#C0C0C0','#CD7F32'];
-const hl = h => h===23 ? '23H' : String(h).padStart(2,'0')+'H';
-const liq = r => r.dur>0 ? r.tot/r.dur : 0;
-const fmt = v => v.toFixed(1).replace('.',',');
-const first = n => n.split(' ')[0];
-const sortRows = rows => rows.slice().sort((a,b)=> b.tot-a.tot || liq(b)-liq(a));
-const cellCls = (v, meta, hIdx) => {
-  if (!meta || v<=0 || hIdx===0) return '';
-  if (v>=meta) return 'g';
-  if (v>=meta*0.9) return 'y';
-  return 'r';
-};
-
-function figSVG(col){
-  return `<svg viewBox="0 0 80 80" aria-hidden="true">
-    <path d="M22 46 Q6 38 12 14 L19 16 Q14 32 27 38 Z" fill="${col}" stroke="#222" stroke-width="1.5" stroke-linejoin="round"/>
-    <path d="M58 46 Q74 38 68 14 L61 16 Q66 32 53 38 Z" fill="${col}" stroke="#222" stroke-width="1.5" stroke-linejoin="round"/>
-    <rect class="body" x="26" y="36" width="28" height="36" rx="10" fill="${col}" stroke="#222" stroke-width="1.5"/>
-    <circle cx="40" cy="22" r="11" fill="#fff" stroke="#222" stroke-width="1.5"/>
-    <circle cx="36" cy="21" r="1.6" fill="#222"/><circle cx="44" cy="21" r="1.6" fill="#222"/>
-    <path d="M36 27 Q40 30 44 27" fill="none" stroke="#222" stroke-width="1.4" stroke-linecap="round"/>
-  </svg>`;
-}
-
-function renderPodiums(){
-  const host = document.getElementById('podiums');
-  host.innerHTML = Object.values(DATA).map(p=>{
-    const rows = sortRows(p.rows);
-    const top = rows.slice(0,3);
-    let slots;
-    if (top.length>=3) slots = [1,0,2];
-    else if (top.length===2) slots = [1,0];
-    else slots = [0];
-    const cols = slots.map(i=>{
-      const r = top[i]; const pos = i;
-      return `<div class="pod pos${pos+1}">
-        ${figSVG(MEDAL_COL[pos])}
-        <div class="pname">${first(r.n)} ${r.n.split(' ').slice(-1)[0]}</div>
-        <div class="pstat">${r.tot} un · LÍQ ${fmt(liq(r))}</div>
-        <div class="step">${pos+1}º</div>
-      </div>`;
-    }).join('');
-    const note = rows.length===1 ? `<div class="note">Só um operador com unidades no processo neste turno.</div>` : '';
-    return `<div class="card"><h3>${p.title}</h3><div class="podium">${cols}</div>${note}</div>`;
-  }).join('');
-}
-
-function renderCharts(){
-  const keys = ['packing','hu','sioc'];
-  document.getElementById('charts').innerHTML = keys.map(k=>{
-    const p = DATA[k]; const rows = sortRows(p.rows);
-    const cols = HOURS.filter(h=>h!==3).map(h=>{
-      const hIdx = HOURS.indexOf(h);
-      const active = rows.filter(r=>r.u[hIdx]>0);
-      if (!active.length) return `<div class="hc"><div class="hl">${hl(h)}</div><div class="bar-wrap"></div><div class="none">sem operador ativo</div></div>`;
-      const met = active.filter(r=>r.u[hIdx]>=p.meta);
-      const nomet = active.filter(r=>r.u[hIdx]<p.meta);
-      const pct = met.length/active.length*100;
-      return `<div class="hc">
-        <div class="hl">${hl(h)}</div>
-        <div class="bar-wrap"><div class="bar" style="height:${pct}%"></div></div>
-        <div class="cnt">${met.length}/${active.length}</div>
-        <div class="met">${met.map(r=>first(r.n)).join('<br>')}</div>
-        <div class="nomet">${nomet.map(r=>first(r.n)).join('<br>')}</div>
-      </div>`;
-    }).join('');
-    return `<div class="card"><h3>${p.title} (meta ${p.meta} un/h)</h3><div class="chart">${cols}</div></div>`;
-  }).join('');
-}
-
-function renderTables(){
-  const host = document.getElementById('tables');
-  host.innerHTML = Object.values(DATA).map(p=>{
-    const rows = sortRows(p.rows);
-    const head = `<tr><th style="width:5%">#</th><th style="width:13%">REPRESENTANTE</th>${HOURS.map(h=>`<th style="width:7%">${hl(h)}</th>`).join('')}<th style="width:10%">LÍQ.</th><th style="width:9%">TOT</th></tr>`;
-    const body = rows.map((r,i)=>{
-      const rk = i<3 ? MEDAL[i] : (i+1);
-      const cells = HOURS.map((h,hIdx)=>{
-        const v = r.u[hIdx];
-        if (!v) return `<td>–</td>`;
-        return `<td class="${cellCls(v,p.meta,hIdx)}">${v}</td>`;
-      }).join('');
-      return `<tr><td class="rk">${rk}</td><td class="nm">${r.n}</td>${cells}<td class="liq">${fmt(liq(r))}</td><td class="tot">${r.tot}</td></tr>`;
-    }).join('');
-    const totals = HOURS.map((h,hIdx)=>{
-      const s = rows.reduce((a,r)=>a+r.u[hIdx],0);
-      return `<td>${s||'–'}</td>`;
-    }).join('');
-    const totU = rows.reduce((a,r)=>a+r.tot,0);
-    const totD = rows.reduce((a,r)=>a+r.dur,0);
-    const totRow = `<tr class="totrow"><td></td><td class="nm">Total</td>${totals}<td>${totD>0?fmt(totU/totD):'–'}</td><td>${totU}</td></tr>`;
-    return `<div class="card"><h3>${p.title}${p.meta?'':''}</h3><div class="tw"><table><thead>${head}</thead><tbody>${body}${totRow}</tbody></table></div></div>`;
-  }).join('');
-}
-
-document.getElementById('themeBtn').addEventListener('click', ()=>{
-  const dark = document.body.classList.toggle('dark');
-  document.getElementById('themeBtn').textContent = dark ? 'Modo claro' : 'Modo noturno';
-});
-
-renderPodiums();
-renderCharts();
-renderTables();
+function toggleTheme(){var d=document.body.classList.toggle('dark');document.getElementById('tbtn').textContent=d?'Modo claro':'Modo noturno';}
 </script>
-</body>
-</html>
+</body></html>
